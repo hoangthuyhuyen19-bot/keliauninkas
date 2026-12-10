@@ -1,36 +1,39 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "london-on-a-budget-3-days",
+    "title": "London on a Budget: A Practical 3-Day Guide",
+    "date": "2026-12-08",
+    "category": "city-guides",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "london",
+      "budget travel",
+      "city guide",
+      "itinerary"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Keliauninkas Guides",
+    "featuredImage": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxsb25kb24lMjB0cmF2ZWx8ZW58MHwwfHx8MTc5NjkxNzM1Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The capital eats budgets for breakfast — unless you plan it. Three realistic days covering the free museums, the transport maths and where to eat well for under £15.",
+    "content": "# London on a Budget: A Practical 3-Day Guide\n\nLondon doesn't have to be expensive — it has to be *planned*. This is the three-day version we give every visiting friend, built on free museums, honest transport maths and food that doesn't require a reservation.\n\n## The Transport Maths (Do This First)\n\n- **Contactless card, not paper tickets** — daily fare capping applies automatically\n- Zones 1–2 is where 90% of this guide lives; you rarely need to leave them\n- Buses cost less than the Tube and you see the city — the number 11 route is a free sightseeing tour past Westminster and St Paul's\n\nRough transport budget for three full days: **£25–30**, capped.\n\n## Day 1 — The Icons, Mostly Free\n\nMorning: walk **South Bank** from London Bridge to the Tate Modern (free). Cross the river via **Tate to St Paul's** footbridge. Afternoon: the **National Gallery** (free) in Trafalgar Square, then walk through St James's Park to Westminster for the outside of the things you can't afford inside. Evening: dinner around Chinatown or the street-food markets (see below).\n\n## Day 2 — Museums You'd Pay For Anywhere Else\n\nPick two of the big free four — **Natural History** (dinosaurs, go early), **Science Museum**, **V&A** (the courtyard café alone justifies the trip), **British Museum** (Rosetta Stone, crowds thin after 3pm). All free, all world-class. Evening: a West End show via the **day-lottery apps** — £20-30 for seats that list at £90.\n\n## Day 3 — Neighbourhood London\n\nMorning: **Borough Market** early (browse, then eat elsewhere or grab a £6 toastie), walk through **Leadenhall Market**, then **Spitalfields/Shoreditch** street art and vintage. Afternoon: **Regent's Canal** walk from Angel to Camden — one of the city's best free afternoons. Sunset: **Primrose Hill** for the skyline, with a supermarket picnic.\n\n## Eating Well Under £15\n\n- Market halls (Borough, Camden, Spitalfields) — global food at £8–12\n- **Pub lunches:** many still do £10-14 hearty mains at midday\n- Supermarket meal deals for picnic days — genuinely a British institution\n- Chinatown bakerries: a filling roast duck bun costs pocket change\n\n## Honest Total\n\nThree days, two people: transport ~£60, food ~£150, attractions ~£40, lottery-show night ~£50. **Under £300 for a genuinely full London weekend** — a third of what the same trip costs unplanned.\n\nThe city rewards walkers. Nearly everything above sits within an hour's stroll of something else famous. Lace up, and let the budget take care of itself.\n\n---\n\n*Cover photo: Photo by Benjamin Davies on Unsplash*",
+    "rating": 4.5,
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "railcards-compared-uk",
+    "title": "Railcards Compared: Which UK Travel Pass Actually Saves Money",
+    "date": "2026-12-09",
+    "category": "travel-comparisons",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "railcard",
+      "uk travel",
+      "comparison",
+      "savings"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Keliauninkas Guides",
+    "featuredImage": "https://images.unsplash.com/photo-1486299267070-83823f5448dd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxsb25kb24lMjB0cmF2ZWx8ZW58MHwwfHx8MTc5NjkxNzM1Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The full railcard field compared: who qualifies, what each costs, and the minimum annual spend needed before it pays for itself — plus the multi-pass stacking rule most people miss.",
+    "content": "# Railcards Compared: Which UK Travel Pass Actually Saves Money\n\nA railcard is a rare thing: a discount product that usually works exactly as advertised. The only question is which one — and whether you'll clear the break-even.\n\n## The Field\n\n| Railcard | Price/yr | Eligibility | Typical saving |\n|---|---|---|---|\n| 16–25 | ~£30 | Age, or full-time student of any age | 1/3 off most fares |\n| 26–30 | ~£30 | Age band, digital only | 1/3 off, no peak-time trains in the London area |\n| Senior | ~£30 | 60+ | 1/3 off |\n| Two Together | ~£30 | Two named adults travelling together | 1/3 off both — the hidden weapon for couples |\n| Family & Friends | ~£30 | 1 adult + 1 child minimum | 60% off child fares, 1/3 off adults |\n| Network / regional cards | varies | Regional travel only | Best value if you never leave the region |\n\n## The Break-Even Maths\n\nA 1/3 discount pays back a £30 railcard at **£90 of eligible fares per year**. That's one London–Manchester return, or two moderately ambitious day trips. Most people clear it by April.\n\n## The Stacking Rule (Where Real Money Hides)\n\nRailcards combine with **Advance tickets** — the already-discounted fares bought early for specific trains. Railcard + Advance fare is the cheapest legal way to cross the country, and it's fully allowed. They also apply to most **Off-Peak** and **Super Off-Peak** tickets, and to **capped contactless journeys in London** when registered to your card.\n\n## The Traps\n\n- **26–30 card:** no discount on morning peak trains into London zones 1–9 — commuters, check your actual pattern\n- **Two Together:** only when both named people travel — useless for solo days\n- **Digital expiry:** the app-only cards quietly lapse; set a renewal reminder\n\n## The Decision, Simplified\n\n- Under 25 or a student → 16–25, no debate\n- 26–30 and travelling off-peak → the card, always\n- Travelling as a couple more than twice a year → Two Together is the best £30 in UK travel\n- Family with kids 5–15 → the 60% child discount compounds scarily fast on long trips\n\nOne caveat: prices and rules shift annually — confirm on the railcard site before committing. But the maths above has held for a decade: if you take more than two long train trips a year, the plastic pays for itself embarrassingly quickly.\n\n---\n\n*Cover photo: Photo by Marcin Nowak on Unsplash*",
+    "rating": 4.3,
+    "price": "£30–£70/yr",
     "pinned": false
   }
 ]
