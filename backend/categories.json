@@ -32,5 +32,27 @@
       "uk weekend trips",
       "peak district walks"
     ]
+  },
+  {
+    "slug": "scotland-guides",
+    "name": "Scotland Guides",
+    "keywords": [
+      "scotland travel guide",
+      "edinburgh to highlands guide",
+      "scotland road trip guide",
+      "isle of skye guide",
+      "glasgow city guide"
+    ]
+  },
+  {
+    "slug": "free-things-to-do",
+    "name": "Free Things To Do",
+    "keywords": [
+      "free things to do london",
+      "free museums uk",
+      "free walking tours uk",
+      "free attractions uk cities",
+      "free days out uk"
+    ]
   }
 ]

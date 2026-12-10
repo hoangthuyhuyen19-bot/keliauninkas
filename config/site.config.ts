@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'day-trips',
       description: 'Day Trips & Walks articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Scotland Guides',
+      slug: 'scotland-guides',
+      description: 'Scotland Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Free Things To Do',
+      slug: 'free-things-to-do',
+      description: 'Free Things To Do articles and buying advice',
+    },
   ],
 };
 
