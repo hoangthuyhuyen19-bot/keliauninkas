@@ -3,33 +3,34 @@
     "slug": "city-guides",
     "name": "UK City Guides",
     "keywords": [
-      "best uk city guides",
-      "uk city guides review",
-      "uk city guides buying guide",
-      "top rated uk city guides",
-      "how to choose uk city guides"
+      "london city guide",
+      "edinburgh weekend guide",
+      "uk city breaks",
+      "manchester travel guide",
+      "york travel guide",
+      "bath city guide"
     ]
   },
   {
     "slug": "travel-comparisons",
     "name": "Travel Comparisons",
     "keywords": [
-      "best travel comparisons",
-      "travel comparisons review",
-      "travel comparisons buying guide",
-      "top rated travel comparisons",
-      "how to choose travel comparisons"
+      "uk railcard comparison",
+      "uk travel pass comparison",
+      "london transport guide",
+      "hotel vs bnb uk",
+      "airport transfer comparison"
     ]
   },
   {
     "slug": "day-trips",
     "name": "Day Trips & Walks",
     "keywords": [
-      "best day trips & walks",
-      "day trips & walks review",
-      "day trips & walks buying guide",
-      "top rated day trips & walks",
-      "how to choose day trips & walks"
+      "uk day trips",
+      "uk coastal walks",
+      "national trust days out",
+      "uk weekend trips",
+      "peak district walks"
     ]
   }
 ]
