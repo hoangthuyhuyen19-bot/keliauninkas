@@ -6,7 +6,7 @@ category: "free-things-to-do"
 author: "Keliauninkas Guides"
 date: "2026-12-02"
 tags: ["free", "attractions", "uk", "budget"]
-featuredImage: "https://images.unsplash.com/photo-1476990789491-712b869b91a5?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzY290bGFuZCUyMGhpZ2hsYW5kc3xlbnwwfDB8fHwxNzk2OTIxOTA4fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/free-things-to-do/seed_f329af7c21.jpg"
 ---
 
 # Free Things To Do in Britain's Cities

@@ -7,7 +7,7 @@ author: "Keliauninkas Guides"
 date: "2026-12-03"
 tags: ["edinburgh", "city break", "itinerary", "scotland"]
 rating: 4.6
-featuredImage: "https://images.unsplash.com/photo-1589489873423-d1745278a8f4?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzY290bGFuZCUyMGhpZ2hsYW5kcyUyMHRyYXZlbHxlbnwwfDB8fHwxNzk2OTE4OTAyfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/city-guides/seed_5f96a9e271.jpg"
 ---
 
 # Edinburgh Weekend Guide: Two Days Done Properly

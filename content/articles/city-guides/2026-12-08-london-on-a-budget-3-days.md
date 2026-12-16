@@ -7,7 +7,7 @@ author: "Keliauninkas Guides"
 date: "2026-12-08"
 tags: ["london", "budget travel", "city guide", "itinerary"]
 rating: 4.5
-featuredImage: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxsb25kb24lMjB0cmF2ZWx8ZW58MHwwfHx8MTc5NjkxNzM1Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/city-guides/seed_a06d9ce22c.jpg"
 pinned: true
 ---
 

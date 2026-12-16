@@ -7,7 +7,7 @@ author: "Keliauninkas Guides"
 date: "2026-12-05"
 tags: ["york", "day trip", "itinerary", "england"]
 rating: 4.5
-featuredImage: "https://images.unsplash.com/photo-1451337516015-6b6e9a44a8a3?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxzY290bGFuZCUyMGhpZ2hsYW5kcyUyMHRyYXZlbHxlbnwwfDB8fHwxNzk2OTE4OTAyfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/city-guides/seed_0e2362d36f.jpg"
 ---
 
 # York in a Day: The Compact Itinerary

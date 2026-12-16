@@ -8,7 +8,7 @@ date: "2026-12-09"
 tags: ["railcard", "uk travel", "comparison", "savings"]
 rating: 4.3
 price: "£30–£70/yr"
-featuredImage: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxsb25kb24lMjB0cmF2ZWx8ZW58MHwwfHx8MTc5NjkxNzM1Nnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/travel-comparisons/seed_7a84239eb5.jpg"
 ---
 
 # Railcards Compared: Which UK Travel Pass Actually Saves Money
