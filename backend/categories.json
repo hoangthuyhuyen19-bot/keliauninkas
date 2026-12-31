@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "city-guides",
-    "name": "UK City Guides",
-    "keywords": [
-      "london city guide",
-      "edinburgh weekend guide",
-      "uk city breaks",
-      "manchester travel guide",
-      "york travel guide",
-      "bath city guide"
-    ]
-  },
-  {
-    "slug": "travel-comparisons",
-    "name": "Travel Comparisons",
-    "keywords": [
-      "uk railcard comparison",
-      "uk travel pass comparison",
-      "london transport guide",
-      "hotel vs bnb uk",
-      "airport transfer comparison"
-    ]
-  },
-  {
-    "slug": "day-trips",
-    "name": "Day Trips & Walks",
-    "keywords": [
-      "uk day trips",
-      "uk coastal walks",
-      "national trust days out",
-      "uk weekend trips",
-      "peak district walks"
-    ]
-  },
-  {
-    "slug": "scotland-guides",
-    "name": "Scotland Guides",
-    "keywords": [
-      "scotland travel guide",
-      "edinburgh to highlands guide",
-      "scotland road trip guide",
-      "isle of skye guide",
-      "glasgow city guide"
-    ]
-  },
-  {
-    "slug": "free-things-to-do",
-    "name": "Free Things To Do",
-    "keywords": [
-      "free things to do london",
-      "free museums uk",
-      "free walking tours uk",
-      "free attractions uk cities",
-      "free days out uk"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "UK city travel and transport passes",
+  "rss_sources": [
+    "https://www.cntraveler.com/feed/rss",
+    "https://www.nomadicmatt.com/feed/",
+    "https://handluggageonly.co.uk/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "travel-comparisons",
+      "name": "Travel Comparisons",
+      "keywords": [
+        "rail pass comparison uk",
+        "flight vs train comparison",
+        "travel card comparison",
+        "booking site comparison",
+        "travel option value comparison"
+      ]
+    },
+    {
+      "slug": "city-guides",
+      "name": "City Guides",
+      "keywords": [
+        "uk city guide practical",
+        "london guide value",
+        "edinburgh city guide",
+        "manchester city guide",
+        "city break planning guide"
+      ]
+    },
+    {
+      "slug": "day-trips",
+      "name": "Day Trips",
+      "keywords": [
+        "best day trips from london",
+        "day trip cost breakdown",
+        "day trip planning guide",
+        "best coastal day trips",
+        "day trip vs weekend comparison"
+      ]
+    },
+    {
+      "slug": "uk-city-comparisons",
+      "name": "City Comparisons",
+      "keywords": [
+        "edinburgh vs glasgow comparison",
+        "bath vs york comparison",
+        "liverpool vs manchester comparison",
+        "best uk city for weekend",
+        "cheapest uk city breaks"
+      ]
+    },
+    {
+      "slug": "scotland-guides",
+      "name": "Scotland Guides",
+      "keywords": [
+        "scotland travel guide",
+        "highlands itinerary guide",
+        "isle of skye guide",
+        "scotland transport guide",
+        "scotland budget guide"
+      ]
+    }
+  ]
+}

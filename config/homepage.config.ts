@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["travel-comparison","comparison"],
-    guides: ["city","guide","day-trips"],
+    destinations: ["comparison","city-comparison","travel-comparison"],
+    guides: ["guide","scotland","day-trip"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Your UK Travel Guide',
-    heroFallbackDescription: 'City guides, pass comparisons and day trips across Britain.',
-    heroCtaText: 'Explore',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Keliauninkas.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Destination',
-    featuredTitle: 'Featured Destinations',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Compared',
-    destinationsTitle: 'Travel Comparisons',
-    destinationsSubtitle: 'Railcards, passes and ways to travel, side by side',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'City Guides tested side by side, priced honestly',
 
-    guidesEyebrow: 'Explore',
-    guidesTitle: 'UK City Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Travel Posts',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Packing The Camera',
-    emptyStateDescription: 'New UK guides are being scouted right now.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Explore Britain',
-    newsletterDescription: 'City guides and trip ideas every week',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'UK City Guides',
-      slug: 'city-guides',
-      description: 'UK City Guides articles and buying advice',
+      name: 'Travel Comparisons',
+      slug: 'travel-comparisons',
+      description: 'Routes, passes and booking options compared',
     },
     {
       id: 'category-2',
-      name: 'Travel Comparisons',
-      slug: 'travel-comparisons',
-      description: 'Travel Comparisons articles and buying advice',
+      name: 'City Guides',
+      slug: 'city-guides',
+      description: 'UK cities covered without the filler',
     },
     {
       id: 'category-3',
-      name: 'Day Trips & Walks',
+      name: 'Day Trips',
       slug: 'day-trips',
-      description: 'Day Trips & Walks articles and buying advice',
+      description: 'Day trips that justify the early start',
     },
     {
       id: 'category-4',
-      name: 'Scotland Guides',
-      slug: 'scotland-guides',
-      description: 'Scotland Guides articles and buying advice',
+      name: 'City Comparisons',
+      slug: 'uk-city-comparisons',
+      description: 'UK cities compared for a specific kind of trip',
     },
     {
       id: 'category-5',
-      name: 'Free Things To Do',
-      slug: 'free-things-to-do',
-      description: 'Free Things To Do articles and buying advice',
+      name: 'Scotland Guides',
+      slug: 'scotland-guides',
+      description: ' Highlands, cities and islands without the clichés',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
