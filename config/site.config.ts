@@ -11,7 +11,7 @@ export const siteConfig: SiteConfig = {
 
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://keliauninkas.co.uk',
 
-  contactEmail: 'contact@example.com',
+  contactEmail: 'info@keliauninkas.co.uk',
 
   categories: [
     {
